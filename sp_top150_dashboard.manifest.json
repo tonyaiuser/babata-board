@@ -1,35 +1,35 @@
 {
-  "expected_date": "2026-12-05",
-  "generated_at": "2026-12-05T05:15:02.325461+00:00",
-  "html_sha256": "801bfb351b55c22dfa3e3fabb25ae25d00d4818d93a43c193a5b7ff06b9e4972",
+  "expected_date": "2026-12-07",
+  "generated_at": "2026-12-07T04:42:53.329652+00:00",
+  "html_sha256": "d283ef3e5cc3a2bfa850f0826640f1a4847689eb7dc058c36e5c963213489853",
   "outputs": [
     {
-      "bytes": 464586,
+      "bytes": 206063,
       "name": "sp_top150_dashboard.html",
-      "sha256": "801bfb351b55c22dfa3e3fabb25ae25d00d4818d93a43c193a5b7ff06b9e4972"
+      "sha256": "d283ef3e5cc3a2bfa850f0826640f1a4847689eb7dc058c36e5c963213489853"
     },
     {
-      "bytes": 464586,
+      "bytes": 206063,
       "name": "sp_picker_dashboard.html",
-      "sha256": "801bfb351b55c22dfa3e3fabb25ae25d00d4818d93a43c193a5b7ff06b9e4972"
+      "sha256": "d283ef3e5cc3a2bfa850f0826640f1a4847689eb7dc058c36e5c963213489853"
     }
   ],
   "producer": "build_top150_dashboard",
-  "product_count": 353,
+  "product_count": 143,
   "schema_version": 1,
   "source": {
-    "bytes": 522436,
-    "name": "sp_hotlist_2026-12-05.json",
-    "path": "/Users/tonyaiuser/.openclaw/workspace/sp_hotlist_2026-12-05.json",
+    "bytes": 259850,
+    "name": "sp_hotlist_2026-12-07.json",
+    "path": "/Users/tonyaiuser/.openclaw/workspace/sp_hotlist_2026-12-07.json",
     "producer": "sp-monitor",
     "schema_version": 2,
-    "sha256": "bb0932533703dde723a963d61c107e2c756668bb1960534f9a7465dc8543eea5"
+    "sha256": "24f9bd484214ac801cbffdd7679aade12c8c9bde7ba832f7d1a1b85caf8b7a91"
   },
-  "source_date": "2026-12-05",
-  "source_hash": "bb0932533703dde723a963d61c107e2c756668bb1960534f9a7465dc8543eea5",
+  "source_date": "2026-12-07",
+  "source_hash": "24f9bd484214ac801cbffdd7679aade12c8c9bde7ba832f7d1a1b85caf8b7a91",
   "source_health": {
     "contract_profile": "sp-hotlist-v2-top150-health",
-    "results_count": 353,
+    "results_count": 143,
     "sites_successful": 150,
     "sites_total": 150,
     "success_ratio": 1.0,
