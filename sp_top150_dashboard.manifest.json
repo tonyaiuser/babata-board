@@ -1,17 +1,17 @@
 {
   "expected_date": "2026-12-10",
-  "generated_at": "2026-12-10T04:44:36.661922+00:00",
-  "html_sha256": "e9ada9b70e02750323761945e6d8fdcb6e284537012edac67cba10fc77b310fe",
+  "generated_at": "2026-12-10T05:15:05.470282+00:00",
+  "html_sha256": "db6bfd6c77e70f12eaf48d823387aee8f65d44ca90f88bc16a7386afbd04678e",
   "outputs": [
     {
       "bytes": 525765,
       "name": "sp_top150_dashboard.html",
-      "sha256": "e9ada9b70e02750323761945e6d8fdcb6e284537012edac67cba10fc77b310fe"
+      "sha256": "db6bfd6c77e70f12eaf48d823387aee8f65d44ca90f88bc16a7386afbd04678e"
     },
     {
       "bytes": 525765,
       "name": "sp_picker_dashboard.html",
-      "sha256": "e9ada9b70e02750323761945e6d8fdcb6e284537012edac67cba10fc77b310fe"
+      "sha256": "db6bfd6c77e70f12eaf48d823387aee8f65d44ca90f88bc16a7386afbd04678e"
     }
   ],
   "producer": "build_top150_dashboard",
