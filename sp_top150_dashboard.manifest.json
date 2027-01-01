@@ -1,35 +1,35 @@
 {
-  "expected_date": "2026-12-31",
-  "generated_at": "2026-12-31T05:15:05.711062+00:00",
-  "html_sha256": "6b2707c10002e8de0fedf7e6c66d6e1319d450ce1364e289dbb3495b811fd58c",
+  "expected_date": "2027-01-01",
+  "generated_at": "2027-01-01T05:15:06.387165+00:00",
+  "html_sha256": "eda548018140673f2ce2d4767535863634d13ed69369e40769815169521113dd",
   "outputs": [
     {
-      "bytes": 406211,
+      "bytes": 343439,
       "name": "sp_top150_dashboard.html",
-      "sha256": "6b2707c10002e8de0fedf7e6c66d6e1319d450ce1364e289dbb3495b811fd58c"
+      "sha256": "eda548018140673f2ce2d4767535863634d13ed69369e40769815169521113dd"
     },
     {
-      "bytes": 406211,
+      "bytes": 343439,
       "name": "sp_picker_dashboard.html",
-      "sha256": "6b2707c10002e8de0fedf7e6c66d6e1319d450ce1364e289dbb3495b811fd58c"
+      "sha256": "eda548018140673f2ce2d4767535863634d13ed69369e40769815169521113dd"
     }
   ],
   "producer": "build_top150_dashboard",
-  "product_count": 309,
+  "product_count": 257,
   "schema_version": 1,
   "source": {
-    "bytes": 459516,
-    "name": "sp_hotlist_2026-12-31.json",
-    "path": "/Users/tonyaiuser/.openclaw/workspace/sp_hotlist_2026-12-31.json",
+    "bytes": 397968,
+    "name": "sp_hotlist_2027-01-01.json",
+    "path": "/Users/tonyaiuser/.openclaw/workspace/sp_hotlist_2027-01-01.json",
     "producer": "sp-monitor",
     "schema_version": 2,
-    "sha256": "290e4f1abe3d7aa257c1179e61c29e7a21869079fd9eb316b8c7862d0019bb00"
+    "sha256": "2094211c5fdad982d002a89e46dcdfbc017677bf37180b571e474a7ae87b7b23"
   },
-  "source_date": "2026-12-31",
-  "source_hash": "290e4f1abe3d7aa257c1179e61c29e7a21869079fd9eb316b8c7862d0019bb00",
+  "source_date": "2027-01-01",
+  "source_hash": "2094211c5fdad982d002a89e46dcdfbc017677bf37180b571e474a7ae87b7b23",
   "source_health": {
     "contract_profile": "sp-hotlist-v2-top150-health",
-    "results_count": 309,
+    "results_count": 257,
     "sites_successful": 142,
     "sites_total": 150,
     "success_ratio": 0.9467,
@@ -37,5 +37,5 @@
     "top20_sites_total": 20,
     "top20_success_ratio": 0.85
   },
-  "template_sha256": "d01ba26a59afec8cfc6c4a4381b6ec47f6b5f684eb418815fcecba7824d42c4f"
+  "template_sha256": "589fcf58a62be70e9b58eb93969f5970f0a1f8d983fba527d45b30dca8721647"
 }
