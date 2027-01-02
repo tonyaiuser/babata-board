@@ -1,38 +1,38 @@
 {
-  "expected_date": "2027-01-01",
-  "generated_at": "2027-01-01T05:15:06.387165+00:00",
-  "html_sha256": "eda548018140673f2ce2d4767535863634d13ed69369e40769815169521113dd",
+  "expected_date": "2027-01-02",
+  "generated_at": "2027-01-02T10:38:47.349856+00:00",
+  "html_sha256": "af62743b93d8396f8e4839e6bfcf27b5c0bb6f557e00d53a0a1aa7ad5df34e82",
   "outputs": [
     {
-      "bytes": 343439,
+      "bytes": 317669,
       "name": "sp_top150_dashboard.html",
-      "sha256": "eda548018140673f2ce2d4767535863634d13ed69369e40769815169521113dd"
+      "sha256": "af62743b93d8396f8e4839e6bfcf27b5c0bb6f557e00d53a0a1aa7ad5df34e82"
     },
     {
-      "bytes": 343439,
+      "bytes": 317669,
       "name": "sp_picker_dashboard.html",
-      "sha256": "eda548018140673f2ce2d4767535863634d13ed69369e40769815169521113dd"
+      "sha256": "af62743b93d8396f8e4839e6bfcf27b5c0bb6f557e00d53a0a1aa7ad5df34e82"
     }
   ],
   "producer": "build_top150_dashboard",
-  "product_count": 257,
+  "product_count": 187,
   "schema_version": 1,
   "source": {
-    "bytes": 397968,
-    "name": "sp_hotlist_2027-01-01.json",
-    "path": "/Users/tonyaiuser/.openclaw/workspace/sp_hotlist_2027-01-01.json",
+    "bytes": 426314,
+    "name": "sp_hotlist_2027-01-02.json",
+    "path": "/Users/tonyaiuser/.openclaw/workspace/sp_hotlist_2027-01-02.json",
     "producer": "sp-monitor",
     "schema_version": 2,
-    "sha256": "2094211c5fdad982d002a89e46dcdfbc017677bf37180b571e474a7ae87b7b23"
+    "sha256": "623a8b3b86aa201ca6061fb5c98525be86c87e1f7b9b68e09db5cadbce3fa122"
   },
-  "source_date": "2027-01-01",
-  "source_hash": "2094211c5fdad982d002a89e46dcdfbc017677bf37180b571e474a7ae87b7b23",
+  "source_date": "2027-01-02",
+  "source_hash": "623a8b3b86aa201ca6061fb5c98525be86c87e1f7b9b68e09db5cadbce3fa122",
   "source_health": {
     "contract_profile": "sp-hotlist-v2-top150-health",
-    "results_count": 257,
-    "sites_successful": 142,
+    "results_count": 187,
+    "sites_successful": 140,
     "sites_total": 150,
-    "success_ratio": 0.9467,
+    "success_ratio": 0.9333,
     "top20_sites_successful": 17,
     "top20_sites_total": 20,
     "top20_success_ratio": 0.85
